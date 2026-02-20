@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+/* Swiss Modernism Design-System für Tailwind v4 */
+@theme {
+  /* Swiss Modernism Farbpalette */
+  --color-off-white: #f9f9f9;
+  --color-deep-black: #000000;
+  --color-hl-blue: #007aff;
+
+  /* Typografie-System */
+  --font-family-headline: var(--font-inter-tight), sans-serif;
+  --font-family-mono: var(--font-geist-mono), monospace;
+
+  /* Für magnetischen Effekt */
+  --ease-magnetic: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* 12-Spalten Grid */
+  --grid-cols-12: repeat(12, minmax(0, 1fr));
+}
+
+/* Swiss Modernism Base Styles */
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-family-headline);
+  }
+}
+
+/* Utility: Radikaler Weißraum */
+@utility swiss-spacing {
+  padding-left: 2rem;
+  padding-right: 2rem;
+
+  @media (min-width: 768px) {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  @media (min-width: 1024px) {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+}
